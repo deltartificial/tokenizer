@@ -83,4 +83,4 @@ The project follows a clean architecture approach:
 
 ## License
 
-MIT
+Licensed under [MITNC-1.0](LICENSE), `LicenseRef-MITNC-1.0`.
